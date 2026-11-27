@@ -924,6 +924,22 @@ elif [ "$PROP" ] && [ "$PROP" != def ] && [ "$PROP" -gt 0 ]; then
     ui_print "- This version does not support bass-enhancer-boost"
   fi
 fi
+PROP=`grep_prop dolby.bass_freq $OPTIONALS`
+if [ "$PROP" ] && [ "$PROP" != def ] && [ "$PROP" -gt 0 ]; then
+  ui_print "- Changing all bass-enhancer-enable value to true"
+  sed -i 's|bass-enhancer-enable value="false"|bass-enhancer-enable value="true"|g' $FILE
+  ROWS="  200 160"
+  if [ "$ROWS" ]; then
+    ui_print "- Default bass-enhancer-cutoff-frequency value:"
+    ui_print "$ROWS"
+    ui_print "- Changing all bass-enhancer-cutoff-frequency value to $PROP"
+    for ROW in $ROWS; do
+      sed -i "s|bass-enhancer-cutoff-frequency value=\"$ROW\"|bass-enhancer-cutoff-frequency value=\"$PROP\"|g" $FILE
+    done
+  else
+    ui_print "- This version does not support bass-enhancer-cutoff-frequency"
+  fi
+fi
 if [ "`grep_prop dolby.virtualizer $OPTIONALS`" == 1 ]; then
   ui_print "- Changing all virtualizer_enable value to true"
   sed -i 's|virtualizer_enable value="false"|virtualizer_enable value="true"|g' $FILE

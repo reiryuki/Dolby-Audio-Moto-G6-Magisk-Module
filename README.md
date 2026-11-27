@@ -29,6 +29,10 @@ https://t.me/androidryukimodsdiscussions/610
 
 ## Download Links and Changelog
 
+v1.0.0 https://github.com/reiryuki/Dolby-Audio-Moto-G6-Magisk-Module
+- Add a new optional dolby.bass_freq to change bass-enhancer-cutoff-frequency values. Please read Optionals below.
+- Fix sepolicy denials in Android 17
+
 v9.9 https://move2link.co/62a26bf
 - Update libmagiskpolicy.so from Magisk (debug) 31.0 (31000)
 - Prepare /storage/emulated/"$UID"/Android/data/$PKG/ directories
@@ -67,11 +71,6 @@ v9.2
 v9.1
 - Fix wrong manifest.xml location patch target in latest Magisk version
 
-v9.0
-- Tidy up aml.sh
-- Exclude \*audio\*effects\*haptic\*.xml
-- Fix wrong file permissions in some ROMs
-
 ## Download Tutorial
 https://t.me/ryukinotes/97
 
@@ -93,6 +92,7 @@ Possibility of bootloop or even softbrick or a service failure on Read-Only ROM 
 
 ## Optionals
 - https://t.me/ryukinotes/8
+- https://t.me/ryukinotes/101
 - Global: https://t.me/ryukinotes/35
 - Stream: https://t.me/ryukinotes/52
 
