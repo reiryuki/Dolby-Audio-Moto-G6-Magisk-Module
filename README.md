@@ -29,7 +29,7 @@ https://t.me/androidryukimodsdiscussions/610
 
 ## Download Links and Changelog
 
-v1.0.0 https://github.com/reiryuki/Dolby-Audio-Moto-G6-Magisk-Module
+v1.0.0 https://move2link.co/b6fb3b1
 - Add a new optional dolby.bass_freq to change bass-enhancer-cutoff-frequency values. Please read Optionals below.
 - Fix sepolicy denials in Android 17
 
